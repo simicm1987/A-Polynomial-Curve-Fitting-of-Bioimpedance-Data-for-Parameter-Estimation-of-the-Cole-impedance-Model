@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "A Polynomial Curve Fitting of Bioimpedance Data for Parameter Estimation of the Cole-Impedance Model"
+type: software
+license: MIT
+repository-code: "https://github.com/simicm1987/A-Polynomial-Curve-Fitting-of-Bioimpedance-Data-for-Parameter-Estimation-of-the-Cole-impedance-Model"
+authors:
+  - {family-names: "Simić", given-names: "Mitar"}
+  - {family-names: "Freeborn", given-names: "Todd J."}
+  - {family-names: "Seoane", given-names: "Fernando"}
+  - {family-names: "Kanoun", given-names: "Olfa"}
+preferred-citation:
+  type: conference-paper
+  title: "A Polynomial Curve Fitting of Bioimpedance Data for Parameter Estimation of the Cole-Impedance Model"
+  authors:
+    - {family-names: "Simić", given-names: "Mitar"}
+    - {family-names: "Freeborn", given-names: "Todd J."}
+    - {family-names: "Seoane", given-names: "Fernando"}
+    - {family-names: "Kanoun", given-names: "Olfa"}
+  collection-title: "2024 International Workshop on Impedance Spectroscopy (IWIS)"
+  conference:
+    name: "2024 International Workshop on Impedance Spectroscopy (IWIS)"
+    city: "Chemnitz"
+    country: "DE"
+  year: 2024
+  start: "22"
+  end: "27"
+  isbn: "979-8-3315-0762-6"
+  doi: "10.1109/IWIS63047.2024.10847084"
